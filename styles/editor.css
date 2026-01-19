@@ -1,0 +1,41 @@
+/* ============================================
+           EDITOR STYLES (styles/editor.css)
+           ============================================ */
+#editor {
+  min-height: 400px;
+  padding: 20px;
+  outline: none;
+}
+
+#editor:empty:before {
+  content: "Start typing here...";
+  color: #adb5bd;
+}
+
+#editor img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 10px 0;
+}
+
+#editor table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+#editor table td {
+  border: 1px solid #dee2e6;
+  padding: 8px 12px;
+}
+
+#editor ul,
+#editor ol {
+  margin: 10px 0;
+  padding-left: 30px;
+}
+
+#editor li {
+  margin: 5px 0;
+}
