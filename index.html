@@ -145,36 +145,3 @@
 
     <!-- app.js - Main application controller -->
     <script src="./app.js"></script>
-
-    <!--
-    ============================================================
-    FILE STRUCTURE DOCUMENTATION
-    ============================================================
-    
-    In a real project, files would be organized as:
-    
-    project/
-    ├── index.html                  (this file, but with script/link tags)
-    ├── styles/
-    │   ├── reset.css              (base resets)
-    │   ├── layout.css             (container, grid)
-    │   ├── toolbar.css            (toolbar styling)
-    │   ├── editor.css             (editor content styling)
-    │   └── page.css               (page and page-break styling)
-    ├── utils/
-    │   └── dom-utils.js           (DOM measurement utilities)
-    ├── core/
-    │   ├── text-splitter.js       (text splitting algorithm)
-    │   └── page-manager.js        (pagination engine)
-    ├── ui/
-    │   ├── toolbar.js             (toolbar interactions)
-    │   └── page-renderer.js       (page rendering)
-    └── app.js                      (main application controller)
-
-    ============================================================
-    KEY FIX: PROPER REMERGE IMPLEMENTATION
-    ============================================================
-    
-    The original bug was in how multiple clicks were handled:
-    
-    WRONG APPROACH (before):
